@@ -1,0 +1,10 @@
+*.o
+*.od
+*.or
+*.op
+bin/
+sources/utils/ccnr
+sources/simp/depend.mk
+sources/simp/glucose
+sources/simp/glucose_static
+/DiversekSet
